@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Planner</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <h2>My Portfolio</h2>
+
+        <div class="menu-toggle" id="menuToggle">☰</div>
+
+        <ul id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Academic Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Academic Planner</h1>
+
+        <div class="planner">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new academic task"
+          />
+
+          <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <ul id="taskList"></ul>
+      </section>
+
+      <footer>
+        <p>&copy; 2025 Okonkwo Chidinma Henrietta. All Rights Reserved.</p>
+      </footer>
+
+      <script src="js/planner.js"></script>
+      <script src="js/navbar.js"></script>
+    </main>
+  </body>
+</html>
